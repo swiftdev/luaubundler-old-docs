@@ -26,10 +26,10 @@ layout:
 
 <h2 align="center">Introduction</h2>
 
-<p align="center">Luaubundler is a cli lua bundler written in javascript.</p>
+<p align="center">Luaubundler is a cli luau bundler written in javascript.</p>
 
 {% hint style="info" %}
-This documentation is ONLY valid for the outdated javascript version of luaubundler, the new rewritten c++ version can be found at github.com/luaubundler/luaubundler / https://luaubundler.gitbook.io/documentation.
+This documentation is ONLY valid for the outdated javascript version of luaubundler, the new rewritten c++ version can be found at [https://gitub.com/luaubundler/luaubundler](https://gitub.com/luaubundler/luaubundler) or [https://luaubundler.gitbook.io/documentation](https://luaubundler.gitbook.io/documentation)
 {% endhint %}
 
 <p align="center"><a href="https://discord.gg/2aNwJ66MVE" class="button primary" data-icon="discord">Join the discord</a> <a href="https://www.npmjs.com/package/luaubundler" class="button secondary" data-icon="npm">View the package</a></p>
